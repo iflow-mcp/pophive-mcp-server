@@ -1,9 +1,12 @@
 {
-  "name": "pophive-mcp-server",
+  "name": "@iflow-mcp/pophive-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for PopHIVE public health data - Access near real-time health data from Yale's PopHIVE platform",
   "type": "module",
   "main": "server/index.js",
+  "bin": {
+    "pophive-mcp-server": "server/index.js"
+  },
   "keywords": ["public-health", "epidemiology", "cdc", "immunizations", "respiratory", "chronic-disease", "mcp", "claude"],
   "author": {
     "name": "PopHIVE MCP Server",
